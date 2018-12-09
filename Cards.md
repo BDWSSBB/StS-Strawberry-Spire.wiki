@@ -17,7 +17,7 @@ Overwork|Red|0|Gain 2 Weak. Gain 2 Frail. Gain [E] [E]. Draw 2 cards.|Gain 2 Wea
 Power Stomp|Red|2|Deal 14 damage. If the enemy has Vulnerable, it loses 8 Strength this turn.|Deal 17 damage. If the enemy has Vulnerable, it loses 11 Strength this turn.|
 Pump Up|Red|1|Exhaust 1 card. Gain Strength equal to its cost.|Exhaust up to 2 cards in your hand. Gain Strength equal to their costs.|
 Spite|Red|1|Deal 7 damage. Deal 7 damage again for each debuff you have.|Deal 10 damage. Deal 10 damage again for each debuff you have.|
-Taunt|Red|1|Apply 2 Weak. Apply 2 Vulnerable.|Apply 3 Weak. Apply 3 Vulnerable.|
+Taunt|Red|1|Apply 2 Weak. Apply 2 Vulnerable.|Apply 3 Weak. Apply 3 Vulnerable.|Say a line like The Champ!
 Zone Player|Red|1|Deal 9 damage. Retain your hand this turn.|Deal 12 damage. Retain your hand this turn.|
 
 I'm too busy to work on the rest -BDWSSBB
