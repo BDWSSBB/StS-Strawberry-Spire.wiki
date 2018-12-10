@@ -5,7 +5,7 @@ Name|Rarity|Type|Cost|Description|Upgraded|Additional Notes
 ----|------|----|----|-----------|--------|----------------
 Aggression|Uncommon|Skill|1|Draw cards until you have 3 Attacks in hand.|Draw cards until you have 4 Attacks in hand.|
 Beatdown|Rare|Attack|X|Deal 4 damage 2X times. Exhaust.|Deal 6 damage 2X times. Exhaust.|
-Conflagrate|Uncommon|Power|1|Shuffle 2 Burns into your draw pile. Whenever you draw a Burn, gain [E].|Shuffle Burns into your draw pile. Whenever you draw a Burn, gain [E] [E].|Upgrade Name: This is Fine
+Conflagrate|Uncommon|Power|1|Shuffle 2 Burns into your draw pile. Whenever you draw a Burn, gain [E].|Shuffle 2 Burns into your draw pile. Whenever you draw a Burn, gain [E] [E].|Upgrade Name: This is Fine
 Crash Landing|Uncommon|Attack|1|Innate. Deal 7 damage. Deal 7 damage again to ALL enemies. Exhaust.|Innate. Deal 9 damage. Deal 9 damage again to ALL enemies. Exhaust.|
 Debris Pile|Common|Skill|1|At the end of your turn, gain 3 Block for each card in your hand.|At the end of your turn, gain 4 Block for each card in your hand.|Block value uses magic number.
 Draft Punk|Common|Skill|1|Exhaust 2 random cards in your hand. Add 2 random cards into your hand.|Exhaust 3 random cards in your hand. Add 3 random cards into your hand.|
