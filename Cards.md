@@ -73,4 +73,4 @@ Extra Utilities|Uncommon|Skill|0|Next turn, Upgrade all cards in your hand for t
 Fade|Rare|Skill|3|Gain 3 Intangible. Add a Decay Curse into your deck. Exhaust.|Gain 4 Intangible. Add a Decay Curse into your deck. Exhaust.|
 Flashback|Rare|Power|0|Gain 5 Block. Can be upgraded 3 more times.|At the end of your turn, gain 3 Block. Can be upgraded 2 more times.|Find out the rest yourself!
 Neglected Blade|Uncommon|Attack|0|Innate. Ethereal. Deal 20 damage. Permanently reduce this card's damage by 2.|Innate. Ethereal. Deal 20 damage. Permanently reduce this card's damage by 1.|
-Neurons|Rare|Power|3|At the start of your turn, reduce the cost of all cards in your hand to 1 this combat. Become Confused.|At the start of your turn, reduce the cost of all cards in your hand to 1 this combat. Become Confused.|Upgrade Name: Newrons
+Neurons|Rare|Power|3 (2)|At the start of your turn, reduce the cost of all cards in your hand to 1 this combat. Become Confused.|At the start of your turn, reduce the cost of all cards in your hand to 1 this combat. Become Confused.|Upgrade Name: Newrons
