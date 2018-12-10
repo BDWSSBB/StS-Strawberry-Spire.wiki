@@ -62,7 +62,7 @@ Package|Uncommon|Skill|2 (1)|Remove up to 3 cards in your draw pile. Next turn, 
 Refactor|Rare|Skill|1|Lose 30 Focus this turn. Gain 1 Focus.|Lose 3 Focus this turn. Gain 1 Focus.|
 Salvo|Uncommon|Skill|2 (1)|Evoke all your Orbs twice. Exhaust.|Evoke all your Orbs twice. Exhaust.|
 THEL|Uncommon|Attack|4|Costs 1 less [E] for each [E] at the end of your turn. Deal 30 damage. Set this card's cost to 4 this combat.|Costs 1 less [E] for each [E] at the end of your turn. Deal 40 damage. Set this card's cost to 4 this combat.|
-Type or Die|Uncommon|Skill|1|Gain 4 Focus. At the end of your turn, lose 4 Focus. Exhaust.|Gain 5 Focus. At the end of your turn, lose 5 Focus.|
+Type or Die|Uncommon|Skill|1|Gain 4 Focus. At the end of your turn, lose 4 Focus. Exhaust.|Gain 5 Focus. At the end of your turn, lose 5 Focus. Exhaust.|
 
 ## Colorless Cards
 Name|Rarity|Type|Cost|Description|Upgraded|Additional Notes
